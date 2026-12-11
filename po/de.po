@@ -1,0 +1,301 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: weather-radar-de 0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/misc-de/WeatherRadar/issues\n"
+"PO-Revision-Date: 2026-12-11 10:00+0100\n"
+"Last-Translator: misc-de\n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/pollen_watch.py:65
+msgid "Hazel"
+msgstr "Hasel"
+
+#: src/pollen_watch.py:65
+msgid "Alder"
+msgstr "Erle"
+
+#: src/pollen_watch.py:65
+msgid "Ash"
+msgstr "Esche"
+
+#: src/pollen_watch.py:65
+msgid "Birch"
+msgstr "Birke"
+
+#: src/pollen_watch.py:66
+msgid "Grass"
+msgstr "Gräser"
+
+#: src/pollen_watch.py:66
+msgid "Rye"
+msgstr "Roggen"
+
+#: src/pollen_watch.py:66
+msgid "Mugwort"
+msgstr "Beifuß"
+
+#: src/pollen_watch.py:67
+msgid "Ragweed"
+msgstr "Ambrosia"
+
+#: src/pollen_watch.py:71
+msgid "None"
+msgstr "Keine"
+
+#: src/pollen_watch.py:71
+msgid "Low"
+msgstr "Gering"
+
+#: src/pollen_watch.py:71
+msgid "Medium"
+msgstr "Mittel"
+
+#: src/pollen_watch.py:72
+msgid "High"
+msgstr "Hoch"
+
+#: src/pollen_watch.py:115 src/weather_app.py:107 src/weather_app.py:126
+#: src/weather_app.py:643 src/weather_app.py:663
+msgid "Weather Radar"
+msgstr "Wetterradar"
+
+#: src/pollen_watch.py:115
+msgid "Pollen Today"
+msgstr "Pollen heute"
+
+#. Translators: date and time, strftime format (%e day, %b month, %H:%M time)
+#: src/ui.py:57
+msgid "%b %e, %H:%M"
+msgstr "%e. %b, %H:%M"
+
+#: src/ui.py:65 src/weather_app.py:128
+msgid "Choose Place"
+msgstr "Ort wählen"
+
+#: src/ui.py:74 src/weather_app.py:334
+msgid "Current Location"
+msgstr "Aktueller Standort"
+
+#: src/ui.py:79
+msgid "Town or Municipality"
+msgstr "Stadt oder Gemeinde"
+
+#: src/ui.py:83 src/ui.py:120
+msgid "Places in Germany"
+msgstr "Orte in Deutschland"
+
+#: src/ui.py:106
+msgid "Searching…"
+msgstr "Suche läuft …"
+
+#: src/ui.py:116
+msgid "The search is not available. Is the phone online?"
+msgstr "Die Suche ist nicht verfügbar. Ist das Telefon online?"
+
+#: src/ui.py:118
+msgid "No place found"
+msgstr "Kein Ort gefunden"
+
+#: src/weather_app.py:62
+msgid "Low and Up"
+msgstr "Ab gering"
+
+#: src/weather_app.py:62
+msgid "Medium and Up"
+msgstr "Ab mittel"
+
+#: src/weather_app.py:63
+msgid "High Only"
+msgstr "Nur hoch"
+
+#: src/weather_app.py:132
+msgid "About Weather Radar"
+msgstr "Info zu Wetterradar"
+
+#: src/weather_app.py:134
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+#: src/weather_app.py:140
+msgid "Radar"
+msgstr "Radar"
+
+#: src/weather_app.py:142
+msgid "Warnings"
+msgstr "Warnungen"
+
+#: src/weather_app.py:144 src/weather_app.py:505
+msgid "Pollen"
+msgstr "Pollen"
+
+#: src/weather_app.py:178
+msgid "Radar: Deutscher Wetterdienst"
+msgstr "Radar: Deutscher Wetterdienst"
+
+#: src/weather_app.py:187 src/weather_app.py:276
+msgid "Play"
+msgstr "Abspielen"
+
+#: src/weather_app.py:201
+msgid "Light"
+msgstr "Leicht"
+
+#: src/weather_app.py:201
+msgid "Moderate"
+msgstr "Mäßig"
+
+#: src/weather_app.py:202
+msgid "Heavy"
+msgstr "Stark"
+
+#: src/weather_app.py:202
+msgid "Very Heavy"
+msgstr "Sehr stark"
+
+#: src/weather_app.py:245
+msgid "The radar is not available. Is the phone online?"
+msgstr "Das Radar ist nicht verfügbar. Ist das Telefon online?"
+
+#: src/weather_app.py:261
+#, python-format
+msgid "%s · Forecast"
+msgstr "%s · Vorhersage"
+
+#: src/weather_app.py:263
+#, python-format
+msgid "%s · Now"
+msgstr "%s · Jetzt"
+
+#: src/weather_app.py:281
+msgid "Pause"
+msgstr "Pause"
+
+#: src/weather_app.py:307
+msgid "Locating…"
+msgstr "Standort wird ermittelt …"
+
+#: src/weather_app.py:321
+msgid "Location not available"
+msgstr "Standort nicht verfügbar"
+
+#: src/weather_app.py:392
+msgid "Weather Warnings"
+msgstr "Unwetterwarnungen"
+
+#: src/weather_app.py:395
+msgid "Loading…"
+msgstr "Wird geladen …"
+
+#: src/weather_app.py:396
+msgid "No place"
+msgstr "Kein Ort"
+
+#: src/weather_app.py:401
+msgid "Could not load the warnings"
+msgstr "Warnungen konnten nicht geladen werden"
+
+#: src/weather_app.py:402 src/weather_app.py:496
+msgid "Is the phone online?"
+msgstr "Ist das Telefon online?"
+
+#: src/weather_app.py:407
+msgid "No Weather Warnings"
+msgstr "Keine Unwetterwarnungen"
+
+#: src/weather_app.py:412
+msgid "Notifications of weather warnings and of civil protection come from the Warnings app"
+msgstr "Benachrichtigungen zu Unwettern und vom Bevölkerungsschutz kommen von der App Warnungen"
+
+#: src/weather_app.py:414
+msgid "Open Warnings"
+msgstr "Warnungen öffnen"
+
+#: src/weather_app.py:432
+#, python-format
+msgid "%(from)s until %(until)s"
+msgstr "%(from)s bis %(until)s"
+
+#: src/weather_app.py:494
+msgid "Could not load the pollen forecast"
+msgstr "Pollenvorhersage konnte nicht geladen werden"
+
+#: src/weather_app.py:509
+msgid "Choose a region below"
+msgstr "Wähle unten eine Region"
+
+#: src/weather_app.py:511
+msgid "No forecast at the moment"
+msgstr "Zurzeit keine Vorhersage"
+
+#: src/weather_app.py:520
+msgid "Pollen hazard index of the Deutscher Wetterdienst, issued daily at 11 o'clock"
+msgstr "Pollenflug-Gefahrenindex des Deutschen Wetterdienstes, täglich um 11 Uhr"
+
+#: src/weather_app.py:535
+msgid "Today"
+msgstr "Heute"
+
+#: src/weather_app.py:537
+msgid "Tomorrow"
+msgstr "Morgen"
+
+#: src/weather_app.py:556
+msgid "Automatic"
+msgstr "Automatisch"
+
+#: src/weather_app.py:557
+msgid "Region"
+msgstr "Region"
+
+#: src/weather_app.py:562
+msgid "From the place shown"
+msgstr "Vom angezeigten Ort"
+
+#: src/weather_app.py:563
+msgid "Not found for this place"
+msgstr "Für diesen Ort nicht gefunden"
+
+#: src/weather_app.py:576 src/weather_app.py:579
+msgid "Pollen Alert"
+msgstr "Pollenalarm"
+
+#: src/weather_app.py:577
+msgid "A notification in the morning when one of your pollen is expected"
+msgstr "Morgens eine Benachrichtigung, wenn eine deiner Pollenarten erwartet wird"
+
+#: src/weather_app.py:581
+msgid "Level"
+msgstr "Stufe"
+
+#: src/weather_app.py:586
+msgid "Pollen Types"
+msgstr "Pollenarten"
+
+#: src/weather_app.py:588 src/weather_app.py:621
+msgid "None chosen"
+msgstr "Keine gewählt"
+
+#: src/weather_app.py:647
+msgid "Rain radar with forecast, weather warnings and pollen for Germany"
+msgstr "Regenradar mit Vorhersage, Unwetterwarnungen und Pollenflug für Deutschland"
+
+#: src/weather_app.py:649
+msgid "Radar, Warnings and Pollen"
+msgstr "Radar, Warnungen und Pollen"
+
+#: src/weather_app.py:651
+msgid "Open data of the DWD; warnings through Bright Sky"
+msgstr "Offene Daten des DWD; Warnungen über Bright Sky"
+
+#: src/weather_app.py:652
+msgid "Map"
+msgstr "Karte"
+
+#: src/weather_app.py:654
+msgid "Place Search"
+msgstr "Ortssuche"

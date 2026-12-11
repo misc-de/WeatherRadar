@@ -1,0 +1,9 @@
+[Unit]
+Description=Pollen alert of the Weather Radar app
+# Nothing to do until the app saved its settings
+ConditionPathExists=%h/.config/weather-radar-de/config.json
+
+[Service]
+Type=oneshot
+ExecStart=@BINDIR@/weather-radar-de --pollen-check
+Nice=10

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.cais.WeatherRadar</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Weather Radar</name>
+  <name xml:lang="de">Wetterradar</name>
+  <name xml:lang="es">Radar meteorológico</name>
+  <name xml:lang="fr">Radar météo</name>
+  <name xml:lang="it">Radar meteo</name>
+  <name xml:lang="nl">Weerradar</name>
+  <name xml:lang="pl">Radar pogodowy</name>
+  <name xml:lang="pt">Radar meteorológico</name>
+  <name xml:lang="ru">Метеорадар</name>
+  <summary>Rain radar with forecast, weather warnings and pollen for Germany</summary>
+  <summary xml:lang="de">Regenradar mit Vorhersage, Wetterwarnungen und Pollenflug für Deutschland</summary>
+  <summary xml:lang="es">Radar de lluvia con previsión, avisos meteorológicos y polen para Alemania</summary>
+  <summary xml:lang="fr">Radar de pluie avec prévision, alertes météo et pollen pour l'Allemagne</summary>
+  <summary xml:lang="it">Radar della pioggia con previsione, allerte meteo e pollini per la Germania</summary>
+  <summary xml:lang="nl">Regenradar met verwachting, weerwaarschuwingen en pollen voor Duitsland</summary>
+  <summary xml:lang="pl">Radar opadów z prognozą, ostrzeżenia pogodowe i pyłki dla Niemiec</summary>
+  <summary xml:lang="pt">Radar de chuva com previsão, alertas meteorológicos e pólen para a Alemanha</summary>
+  <summary xml:lang="ru">Радар осадков с прогнозом, предупреждения о погоде и пыльца для Германии</summary>
+  <description>
+    <p>The rain radar of the German Weather Service on a map of Germany: the last hour and almost two hours of forecast, to step through or play as an animation.</p>
+    <p>Also the weather warnings for your place and the pollen forecast of the next days, with a notification in the morning when your pollen are expected.</p>
+  </description>
+  <launchable type="desktop-id">de.cais.WeatherRadar.desktop</launchable>
+  <icon type="stock">de.cais.WeatherRadar</icon>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>radar</keyword>
+    <keyword>rain</keyword>
+    <keyword>weather</keyword>
+    <keyword>pollen</keyword>
+    <keyword>DWD</keyword>
+    <keyword>Germany</keyword>
+  </keywords>
+  <url type="homepage">https://github.com/misc-de/WeatherRadar</url>
+  <url type="bugtracker">https://github.com/misc-de/WeatherRadar/issues</url>
+  <url type="vcs-browser">https://github.com/misc-de/WeatherRadar</url>
+  <developer id="de.cais">
+    <name>misc-de</name>
+  </developer>
+  <requires>
+    <display_length compare="ge">360</display_length>
+    <internet>always</internet>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1" date="2026-12-11">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

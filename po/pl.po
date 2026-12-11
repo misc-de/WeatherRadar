@@ -1,0 +1,301 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: weather-radar-de 0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/misc-de/WeatherRadar/issues\n"
+"PO-Revision-Date: 2026-12-11 10:00+0100\n"
+"Last-Translator: misc-de\n"
+"Language-Team: none\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/pollen_watch.py:65
+msgid "Hazel"
+msgstr "Leszczyna"
+
+#: src/pollen_watch.py:65
+msgid "Alder"
+msgstr "Olcha"
+
+#: src/pollen_watch.py:65
+msgid "Ash"
+msgstr "Jesion"
+
+#: src/pollen_watch.py:65
+msgid "Birch"
+msgstr "Brzoza"
+
+#: src/pollen_watch.py:66
+msgid "Grass"
+msgstr "Trawy"
+
+#: src/pollen_watch.py:66
+msgid "Rye"
+msgstr "Żyto"
+
+#: src/pollen_watch.py:66
+msgid "Mugwort"
+msgstr "Bylica"
+
+#: src/pollen_watch.py:67
+msgid "Ragweed"
+msgstr "Ambrozja"
+
+#: src/pollen_watch.py:71
+msgid "None"
+msgstr "Brak"
+
+#: src/pollen_watch.py:71
+msgid "Low"
+msgstr "Niski"
+
+#: src/pollen_watch.py:71
+msgid "Medium"
+msgstr "Średni"
+
+#: src/pollen_watch.py:72
+msgid "High"
+msgstr "Wysoki"
+
+#: src/pollen_watch.py:115 src/weather_app.py:107 src/weather_app.py:126
+#: src/weather_app.py:643 src/weather_app.py:663
+msgid "Weather Radar"
+msgstr "Radar pogodowy"
+
+#: src/pollen_watch.py:115
+msgid "Pollen Today"
+msgstr "Pyłki dziś"
+
+#. Translators: date and time, strftime format (%e day, %b month, %H:%M time)
+#: src/ui.py:57
+msgid "%b %e, %H:%M"
+msgstr "%e %b, %H:%M"
+
+#: src/ui.py:65 src/weather_app.py:128
+msgid "Choose Place"
+msgstr "Wybierz miejsce"
+
+#: src/ui.py:74 src/weather_app.py:334
+msgid "Current Location"
+msgstr "Bieżąca lokalizacja"
+
+#: src/ui.py:79
+msgid "Town or Municipality"
+msgstr "Miasto lub gmina"
+
+#: src/ui.py:83 src/ui.py:120
+msgid "Places in Germany"
+msgstr "Miejsca w Niemczech"
+
+#: src/ui.py:106
+msgid "Searching…"
+msgstr "Wyszukiwanie…"
+
+#: src/ui.py:116
+msgid "The search is not available. Is the phone online?"
+msgstr "Wyszukiwanie jest niedostępne. Czy telefon jest online?"
+
+#: src/ui.py:118
+msgid "No place found"
+msgstr "Nie znaleziono miejsca"
+
+#: src/weather_app.py:62
+msgid "Low and Up"
+msgstr "Od niskiego"
+
+#: src/weather_app.py:62
+msgid "Medium and Up"
+msgstr "Od średniego"
+
+#: src/weather_app.py:63
+msgid "High Only"
+msgstr "Tylko wysoki"
+
+#: src/weather_app.py:132
+msgid "About Weather Radar"
+msgstr "O Radarze pogodowym"
+
+#: src/weather_app.py:134
+msgid "Main Menu"
+msgstr "Menu główne"
+
+#: src/weather_app.py:140
+msgid "Radar"
+msgstr "Radar"
+
+#: src/weather_app.py:142
+msgid "Warnings"
+msgstr "Ostrzeżenia"
+
+#: src/weather_app.py:144 src/weather_app.py:505
+msgid "Pollen"
+msgstr "Pyłki"
+
+#: src/weather_app.py:178
+msgid "Radar: Deutscher Wetterdienst"
+msgstr "Radar: Deutscher Wetterdienst"
+
+#: src/weather_app.py:187 src/weather_app.py:276
+msgid "Play"
+msgstr "Odtwórz"
+
+#: src/weather_app.py:201
+msgid "Light"
+msgstr "Słaby"
+
+#: src/weather_app.py:201
+msgid "Moderate"
+msgstr "Umiarkowany"
+
+#: src/weather_app.py:202
+msgid "Heavy"
+msgstr "Silny"
+
+#: src/weather_app.py:202
+msgid "Very Heavy"
+msgstr "Bardzo silny"
+
+#: src/weather_app.py:245
+msgid "The radar is not available. Is the phone online?"
+msgstr "Radar jest niedostępny. Czy telefon jest online?"
+
+#: src/weather_app.py:261
+#, python-format
+msgid "%s · Forecast"
+msgstr "%s · Prognoza"
+
+#: src/weather_app.py:263
+#, python-format
+msgid "%s · Now"
+msgstr "%s · Teraz"
+
+#: src/weather_app.py:281
+msgid "Pause"
+msgstr "Wstrzymaj"
+
+#: src/weather_app.py:307
+msgid "Locating…"
+msgstr "Ustalanie lokalizacji…"
+
+#: src/weather_app.py:321
+msgid "Location not available"
+msgstr "Lokalizacja niedostępna"
+
+#: src/weather_app.py:392
+msgid "Weather Warnings"
+msgstr "Ostrzeżenia pogodowe"
+
+#: src/weather_app.py:395
+msgid "Loading…"
+msgstr "Wczytywanie…"
+
+#: src/weather_app.py:396
+msgid "No place"
+msgstr "Brak miejsca"
+
+#: src/weather_app.py:401
+msgid "Could not load the warnings"
+msgstr "Nie udało się wczytać ostrzeżeń"
+
+#: src/weather_app.py:402 src/weather_app.py:496
+msgid "Is the phone online?"
+msgstr "Czy telefon jest online?"
+
+#: src/weather_app.py:407
+msgid "No Weather Warnings"
+msgstr "Brak ostrzeżeń pogodowych"
+
+#: src/weather_app.py:412
+msgid "Notifications of weather warnings and of civil protection come from the Warnings app"
+msgstr "Powiadomienia o ostrzeżeniach pogodowych i ochrony ludności przychodzą z aplikacji Ostrzeżenia"
+
+#: src/weather_app.py:414
+msgid "Open Warnings"
+msgstr "Otwórz Ostrzeżenia"
+
+#: src/weather_app.py:432
+#, python-format
+msgid "%(from)s until %(until)s"
+msgstr "%(from)s do %(until)s"
+
+#: src/weather_app.py:494
+msgid "Could not load the pollen forecast"
+msgstr "Nie udało się wczytać prognozy pyłków"
+
+#: src/weather_app.py:509
+msgid "Choose a region below"
+msgstr "Wybierz region poniżej"
+
+#: src/weather_app.py:511
+msgid "No forecast at the moment"
+msgstr "Obecnie brak prognozy"
+
+#: src/weather_app.py:520
+msgid "Pollen hazard index of the Deutscher Wetterdienst, issued daily at 11 o'clock"
+msgstr "Indeks pyłkowy Deutscher Wetterdienst, publikowany codziennie o 11"
+
+#: src/weather_app.py:535
+msgid "Today"
+msgstr "Dziś"
+
+#: src/weather_app.py:537
+msgid "Tomorrow"
+msgstr "Jutro"
+
+#: src/weather_app.py:556
+msgid "Automatic"
+msgstr "Automatycznie"
+
+#: src/weather_app.py:557
+msgid "Region"
+msgstr "Region"
+
+#: src/weather_app.py:562
+msgid "From the place shown"
+msgstr "Z pokazanego miejsca"
+
+#: src/weather_app.py:563
+msgid "Not found for this place"
+msgstr "Nie znaleziono dla tego miejsca"
+
+#: src/weather_app.py:576 src/weather_app.py:579
+msgid "Pollen Alert"
+msgstr "Alert pyłkowy"
+
+#: src/weather_app.py:577
+msgid "A notification in the morning when one of your pollen is expected"
+msgstr "Rano powiadomienie, gdy spodziewany jest jeden z twoich pyłków"
+
+#: src/weather_app.py:581
+msgid "Level"
+msgstr "Poziom"
+
+#: src/weather_app.py:586
+msgid "Pollen Types"
+msgstr "Rodzaje pyłków"
+
+#: src/weather_app.py:588 src/weather_app.py:621
+msgid "None chosen"
+msgstr "Nie wybrano"
+
+#: src/weather_app.py:647
+msgid "Rain radar with forecast, weather warnings and pollen for Germany"
+msgstr "Radar opadów z prognozą, ostrzeżeniami pogodowymi i pyłkami dla Niemiec"
+
+#: src/weather_app.py:649
+msgid "Radar, Warnings and Pollen"
+msgstr "Radar, ostrzeżenia i pyłki"
+
+#: src/weather_app.py:651
+msgid "Open data of the DWD; warnings through Bright Sky"
+msgstr "Otwarte dane DWD; ostrzeżenia przez Bright Sky"
+
+#: src/weather_app.py:652
+msgid "Map"
+msgstr "Mapa"
+
+#: src/weather_app.py:654
+msgid "Place Search"
+msgstr "Wyszukiwanie miejsc"

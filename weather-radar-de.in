@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+# Weather Radar: the window, or with --pollen-check the pollen alert (the user timer)
+import gettext
+import sys
+
+sys.path.insert(0, "@PKGDATADIR@")
+gettext.bindtextdomain("@DOMAIN@", "@LOCALEDIR@")
+
+from weather_app import main  # noqa: E402
+
+sys.exit(main())

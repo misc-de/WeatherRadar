@@ -1,0 +1,10 @@
+[Unit]
+Description=Pollen alert in the morning (hourly from 7 to 12 o'clock until it went out)
+
+[Timer]
+OnCalendar=*-*-* 07..12:00:00
+Persistent=true
+AccuracySec=5min
+
+[Install]
+WantedBy=timers.target
